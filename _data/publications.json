@@ -88,6 +88,69 @@
     "bibtex": "@inproceedings{Sagodi2026b,\n  author = {S\\'agodi, \\'Abel and Park, Il Memming},\n  title = {Universal Approximation Theorems for Dynamical Systems with Infinite-Time Horizon Guarantees},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},\n  year = 2026,\n  month = dec,\n  url = {https://openreview.net/forum?id=JFUIDA4w6C},\n  url2 = {https://neurips.cc/virtual/2026/loc/sydney/poster/153723},\n  eprint = {2602.08640},\n  archiveprefix = {arXiv},\n  primaryclass = {math.DS},\n  abstract = {Universal approximation theorems establish the expressive capacity of neural network architectures. For dynamical systems, existing results are limited to finite time horizons or systems with a globally stable equilibrium, leaving multistability and limit cycles unaddressed. We prove that Neural ODEs achieve $\\varepsilon$-$\\delta$ closeness -- trajectories within error $\\varepsilon$ except for initial conditions of measure $< \\delta$ -- over the infinite time horizon $[0,\\infty)$ for three target classes: (1) Morse-Smale systems (a structurally stable class) with hyperbolic fixed points, (2) Morse-Smale systems with hyperbolic limit cycles via exact period matching, and (3) systems with normally hyperbolic continuous attractors via discretization. We further establish a temporal generalization bound: $\\varepsilon$-$\\delta$ closeness implies Lp error $\\leq \\varepsilon^p + \\delta \\cdot D^p$ for all $t \\geq 0$, bridging topological guarantees to training metrics. These results provide the first universal approximation framework for multistable infinite-horizon dynamics.},\n}"
   },
   {
+    "key": "dePolavieja2026a",
+    "kind": "preprint",
+    "kind_name": "Preprint",
+    "refereed": false,
+    "year": 2026,
+    "month": 12,
+    "year_label": "2026",
+    "authors": [
+      {
+        "family": "de Polavieja",
+        "von": "de",
+        "given": "Gonzalo G.",
+        "jr": "",
+        "display": "de Polavieja, G. G.",
+        "member": false
+      },
+      {
+        "family": "Sung",
+        "von": "",
+        "given": "Doohyun",
+        "jr": "",
+        "display": "Sung, D.",
+        "member": false
+      },
+      {
+        "family": "Park",
+        "von": "",
+        "given": "Il Memming",
+        "jr": "",
+        "display": "Park, I. M.",
+        "member": true
+      },
+      {
+        "family": "Ságodi",
+        "von": "",
+        "given": "Abel",
+        "jr": "",
+        "display": "Ságodi, A.",
+        "member": true
+      }
+    ],
+    "authors_html": "de Polavieja, G. G., Sung, D., <strong class=\"member\">Park, I. M.</strong>, &amp; <strong class=\"member\">Ságodi, A.</strong>",
+    "title": "Automating Model-Based Reasoning",
+    "title_html": "Automating Model-Based Reasoning",
+    "venue_html": "PhilArchive",
+    "note_html": "PhilArchive preprint",
+    "in_press": false,
+    "abstract_html": "We describe and analyze the efforts of two research teams in automating part of their research. Viewing modeling broadly as analogy making, and scientific progress as (1) expanding the boundaries of hypothesis space and (2) narrowing down within it, we propose two loops of model-based reasoning to analyze the automations. We read the two automations through Magnani&#x27;s eco-cognitive model of abduction. The closed loop performs manipulative abduction through interventions on a neural population within a fixed model space. The co-scientist automates creative abduction, starting from representations drawn from the literature and then building new ones that attempt to avoid the failures or limitations found by symbolic systems that check the consequences of the representation. These are the practitioners&#x27; accounts of reasoning being done in their own labs or their own work. Finally, we identify four risks: a posterior that settles on an inadequate candidate; what the laboratory&#x27;s members no longer learn by doing the work; the illusion that a proposed representation is intelligible; and the co-scientist&#x27;s own understanding at each of its inferences. Each of these harms occurs only through irresponsible use on the human side: adopting a model or a representation without retracing the machine&#x27;s steps to examine its empirical adequacy and the laboratory&#x27;s understanding of it.",
+    "links": [
+      {
+        "label": "Link",
+        "url": "https://philarchive.org/rec/DEPAMR"
+      }
+    ],
+    "themes": [],
+    "tags": [],
+    "labels": [],
+    "selected": false,
+    "apa_html": "de Polavieja, G. G., Sung, D., Park, I. M., & Ságodi, A. (2026). <i>Automating Model-Based Reasoning</i>. https://philarchive.org/rec/DEPAMR",
+    "apa_text": "de Polavieja, G. G., Sung, D., Park, I. M., & Ságodi, A. (2026). Automating Model-Based Reasoning. https://philarchive.org/rec/DEPAMR",
+    "bibtex": "@unpublished{dePolavieja2026a,\n  author = {Gonzalo G. de Polavieja and Doohyun Sung and Il Memming Park and \\'Abel S\\'agodi},\n  title = {Automating Model-Based Reasoning},\n  journal = {PhilArchive},\n  year = 2026,\n  month = dec,\n  note = {PhilArchive preprint},\n  url = {https://philarchive.org/rec/DEPAMR},\n  abstract = {We describe and analyze the efforts of two research teams in automating part of their research. Viewing modeling broadly as analogy making, and scientific progress as (1) expanding the boundaries of hypothesis space and (2) narrowing down within it, we propose two loops of model-based reasoning to analyze the automations. We read the two automations through Magnani's eco-cognitive model of abduction. The closed loop performs manipulative abduction through interventions on a neural population within a fixed model space. The co-scientist automates creative abduction, starting from representations drawn from the literature and then building new ones that attempt to avoid the failures or limitations found by symbolic systems that check the consequences of the representation. These are the practitioners' accounts of reasoning being done in their own labs or their own work. Finally, we identify four risks: a posterior that settles on an inadequate candidate; what the laboratory's members no longer learn by doing the work; the illusion that a proposed representation is intelligible; and the co-scientist's own understanding at each of its inferences. Each of these harms occurs only through irresponsible use on the human side: adopting a model or a representation without retracing the machine's steps to examine its empirical adequacy and the laboratory's understanding of it.},\n  keywords = {model-based reasoning, abduction, automated science, closed-loop experiments, AI co-scientist},\n}"
+  },
+  {
     "key": "Jeon2026a",
     "kind": "preprint",
     "kind_name": "Preprint",
