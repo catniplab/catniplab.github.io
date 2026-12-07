@@ -66,6 +66,13 @@ def test_persons_splits_on_and_and_collapses_whitespace(bp):
     assert [p["display"] for p in ps] == ["Park, I. M.", "Pillow, J."]
 
 
+def test_persons_keeps_accent_that_opens_a_later_name(bp):
+    # bibtexparser's splitter alone returns "Abel S\'agodi" for the second name
+    ps = bp.persons(r"Il Memming Park and \'Abel S\'agodi and \v{S}imon Ko")
+    assert [p["display"] for p in ps] == [
+        "Park, I. M.", "S\u00e1godi, \u00c1.", "Ko, \u0160."]
+
+
 def test_bad_name_list_is_bib_error(bp, build_one):
     with pytest.raises(bp.BibError, match="cannot parse names"):
         build_one("@article{K, title = {T}, author = {A Bee and C Dee,}, year = 2010}")

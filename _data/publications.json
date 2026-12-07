@@ -123,13 +123,13 @@
       {
         "family": "Ságodi",
         "von": "",
-        "given": "Abel",
+        "given": "Ábel",
         "jr": "",
-        "display": "Ságodi, A.",
+        "display": "Ságodi, Á.",
         "member": true
       }
     ],
-    "authors_html": "de Polavieja, G. G., Sung, D., <strong class=\"member\">Park, I. M.</strong>, &amp; <strong class=\"member\">Ságodi, A.</strong>",
+    "authors_html": "de Polavieja, G. G., Sung, D., <strong class=\"member\">Park, I. M.</strong>, &amp; <strong class=\"member\">Ságodi, Á.</strong>",
     "title": "Automating Model-Based Reasoning",
     "title_html": "Automating Model-Based Reasoning",
     "venue_html": "PhilArchive",
@@ -146,8 +146,8 @@
     "tags": [],
     "labels": [],
     "selected": false,
-    "apa_html": "de Polavieja, G. G., Sung, D., Park, I. M., & Ságodi, A. (2026). <i>Automating Model-Based Reasoning</i>. https://philarchive.org/rec/DEPAMR",
-    "apa_text": "de Polavieja, G. G., Sung, D., Park, I. M., & Ságodi, A. (2026). Automating Model-Based Reasoning. https://philarchive.org/rec/DEPAMR",
+    "apa_html": "de Polavieja, G. G., Sung, D., Park, I. M., & Ságodi, Á. (2026). <i>Automating Model-Based Reasoning</i>. https://philarchive.org/rec/DEPAMR",
+    "apa_text": "de Polavieja, G. G., Sung, D., Park, I. M., & Ságodi, Á. (2026). Automating Model-Based Reasoning. https://philarchive.org/rec/DEPAMR",
     "bibtex": "@unpublished{dePolavieja2026a,\n  author = {Gonzalo G. de Polavieja and Doohyun Sung and Il Memming Park and \\'Abel S\\'agodi},\n  title = {Automating Model-Based Reasoning},\n  journal = {PhilArchive},\n  year = 2026,\n  month = dec,\n  note = {PhilArchive preprint},\n  url = {https://philarchive.org/rec/DEPAMR},\n  abstract = {We describe and analyze the efforts of two research teams in automating part of their research. Viewing modeling broadly as analogy making, and scientific progress as (1) expanding the boundaries of hypothesis space and (2) narrowing down within it, we propose two loops of model-based reasoning to analyze the automations. We read the two automations through Magnani's eco-cognitive model of abduction. The closed loop performs manipulative abduction through interventions on a neural population within a fixed model space. The co-scientist automates creative abduction, starting from representations drawn from the literature and then building new ones that attempt to avoid the failures or limitations found by symbolic systems that check the consequences of the representation. These are the practitioners' accounts of reasoning being done in their own labs or their own work. Finally, we identify four risks: a posterior that settles on an inadequate candidate; what the laboratory's members no longer learn by doing the work; the illusion that a proposed representation is intelligible; and the co-scientist's own understanding at each of its inferences. Each of these harms occurs only through irresponsible use on the human side: adopting a model or a representation without retracing the machine's steps to examine its empirical adequacy and the laboratory's understanding of it.},\n  keywords = {model-based reasoning, abduction, automated science, closed-loop experiments, AI co-scientist},\n}"
   },
   {
@@ -453,9 +453,9 @@
       {
         "family": "Ságodi",
         "von": "",
-        "given": "Abel",
+        "given": "Ábel",
         "jr": "",
-        "display": "Ságodi, A.",
+        "display": "Ságodi, Á.",
         "member": true
       },
       {
@@ -475,7 +475,7 @@
         "member": true
       }
     ],
-    "authors_html": "<strong class=\"member\">Liang, A.</strong>, <strong class=\"member\">Ságodi, A.</strong>, <strong class=\"member\">Sokół, P.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
+    "authors_html": "<strong class=\"member\">Liang, A.</strong>, <strong class=\"member\">Ságodi, Á.</strong>, <strong class=\"member\">Sokół, P.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
     "title": "Symmetry-Regularized Learning of Continuous Attractor Dynamics",
     "title_html": "Symmetry-Regularized Learning of Continuous Attractor Dynamics",
     "venue_html": "Computational and Systems Neuroscience (COSYNE)",
@@ -508,8 +508,8 @@
       }
     ],
     "selected": false,
-    "apa_html": "Liang, A., Ságodi, A., Sokół, P., & Park, I. M. (2026). <i>Symmetry-Regularized Learning of Continuous Attractor Dynamics</i> [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
-    "apa_text": "Liang, A., Ságodi, A., Sokół, P., & Park, I. M. (2026). Symmetry-Regularized Learning of Continuous Attractor Dynamics [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
+    "apa_html": "Liang, A., Ságodi, Á., Sokół, P., & Park, I. M. (2026). <i>Symmetry-Regularized Learning of Continuous Attractor Dynamics</i> [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
+    "apa_text": "Liang, A., Ságodi, Á., Sokół, P., & Park, I. M. (2026). Symmetry-Regularized Learning of Continuous Attractor Dynamics [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
     "bibtex": "@inproceedings{Liang2026a,\n  author = {Arthur Liang and \\'Abel S\\'agodi and Piotr Sok\\'o\\l{} and Il Memming Park},\n  title = {Symmetry-Regularized Learning of Continuous Attractor Dynamics},\n  booktitle = {Computational and Systems Neuroscience ({COSYNE})},\n  year = 2026,\n  poster_no = {3-213},\n}"
   },
   {
@@ -1336,9 +1336,9 @@
       {
         "family": "Ságodi",
         "von": "",
-        "given": "Abel",
+        "given": "Ábel",
         "jr": "",
-        "display": "Ságodi, A.",
+        "display": "Ságodi, Á.",
         "member": true
       },
       {
@@ -1358,7 +1358,7 @@
         "member": true
       }
     ],
-    "authors_html": "<strong class=\"member\">Filipe, A. C.</strong>, <strong class=\"member\">Bernaerts, Y.</strong>, <strong class=\"member\">Ságodi, A.</strong>, <strong class=\"member\">Elmakki, M.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
+    "authors_html": "<strong class=\"member\">Filipe, A. C.</strong>, <strong class=\"member\">Bernaerts, Y.</strong>, <strong class=\"member\">Ságodi, Á.</strong>, <strong class=\"member\">Elmakki, M.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
     "title": "One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting",
     "title_html": "One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting",
     "venue_html": "",
@@ -1390,8 +1390,8 @@
       }
     ],
     "selected": false,
-    "apa_html": "Filipe, A. C., Bernaerts, Y., Ságodi, A., Elmakki, M., & Park, I. M. (2025). <i>One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting</i>. https://openreview.net/forum?id=R9feGbYRG7",
-    "apa_text": "Filipe, A. C., Bernaerts, Y., Ságodi, A., Elmakki, M., & Park, I. M. (2025). One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting. https://openreview.net/forum?id=R9feGbYRG7",
+    "apa_html": "Filipe, A. C., Bernaerts, Y., Ságodi, Á., Elmakki, M., & Park, I. M. (2025). <i>One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting</i>. https://openreview.net/forum?id=R9feGbYRG7",
+    "apa_text": "Filipe, A. C., Bernaerts, Y., Ságodi, Á., Elmakki, M., & Park, I. M. (2025). One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting. https://openreview.net/forum?id=R9feGbYRG7",
     "bibtex": "@unpublished{Filipe2025b,\n  author = {A. Carolina Filipe and Yves Bernaerts and \\'Abel S\\'agodi and Mahmoud Elmakki and I. Memming Park},\n  title = {One Model to Train Them All: A Unified Diffusion Framework for Multi-Context Neural Population Forecasting},\n  year = 2025,\n  url = {https://openreview.net/forum?id=R9feGbYRG7},\n}"
   },
   {
@@ -1414,9 +1414,9 @@
       {
         "family": "Ságodi",
         "von": "",
-        "given": "Abel",
+        "given": "Ábel",
         "jr": "",
-        "display": "Ságodi, A.",
+        "display": "Ságodi, Á.",
         "member": true
       },
       {
@@ -1436,7 +1436,7 @@
         "member": true
       }
     ],
-    "authors_html": "<strong class=\"member\">Liang, A.</strong>, <strong class=\"member\">Ságodi, A.</strong>, <strong class=\"member\">Sokół, P.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
+    "authors_html": "<strong class=\"member\">Liang, A.</strong>, <strong class=\"member\">Ságodi, Á.</strong>, <strong class=\"member\">Sokół, P.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
     "title": "Symmetry-Regularized Learning of Continuous Attractor Dynamics",
     "title_html": "Symmetry-Regularized Learning of Continuous Attractor Dynamics",
     "venue_html": "NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations (NeurReps 2025)",
@@ -1486,8 +1486,8 @@
       }
     ],
     "selected": false,
-    "apa_html": "Liang, A., Ságodi, A., Sokół, P., & Park, I. M. (2025). <i>Symmetry-Regularized Learning of Continuous Attractor Dynamics</i> [Conference abstract]. NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations (NeurReps 2025). https://openreview.net/forum?id=W8Gf7CYCo8",
-    "apa_text": "Liang, A., Ságodi, A., Sokół, P., & Park, I. M. (2025). Symmetry-Regularized Learning of Continuous Attractor Dynamics [Conference abstract]. NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations (NeurReps 2025). https://openreview.net/forum?id=W8Gf7CYCo8",
+    "apa_html": "Liang, A., Ságodi, Á., Sokół, P., & Park, I. M. (2025). <i>Symmetry-Regularized Learning of Continuous Attractor Dynamics</i> [Conference abstract]. NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations (NeurReps 2025). https://openreview.net/forum?id=W8Gf7CYCo8",
+    "apa_text": "Liang, A., Ságodi, Á., Sokół, P., & Park, I. M. (2025). Symmetry-Regularized Learning of Continuous Attractor Dynamics [Conference abstract]. NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations (NeurReps 2025). https://openreview.net/forum?id=W8Gf7CYCo8",
     "bibtex": "@inproceedings{Liang2025a,\n  author = {Arthur Liang and \\'Abel S\\'agodi and Piotr Sok\\'o\\l{} and Il Memming Park},\n  title = {Symmetry-Regularized Learning of Continuous Attractor Dynamics},\n  booktitle = {NeurIPS 2025 Workshop on Symmetry and Geometry in Neural Representations (NeurReps 2025)},\n  year = 2025,\n  note = {(4p extended abstract)},\n  url = {https://openreview.net/forum?id=W8Gf7CYCo8},\n  abstract = {Neural population dynamics exhibit rich geometric structure, yet prevailing computational models often overlook this by primarily accounting for variability in the data. We show that incorporating prior knowledge about dynamical symmetries yields efficient and interpretable models. Focusing on ring attractor dynamics---canonical circuits that are approximately equivariant under planar rotations---we introduce a symmetry-regularized variational state space model. Our method augments the standard variational objective with a symmetry penalty, encouraging the learned dynamical system to respect rotational invariance. We demonstrate that this regularization preserves predictive performance while yielding parsimonious models with interpretable latent dynamics. This framework establishes a principled approach for embedding symmetry priors into neural dynamical system learning, highlighting how exploiting geometric structure can improve both scientific insight and model generalization.},\n}"
   },
   {

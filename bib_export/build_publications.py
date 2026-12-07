@@ -114,12 +114,20 @@ def person(raw):
             "display": display, "member": False}
 
 
+# bibtexparser 2.1.0's splitter drops a backslash sequence that opens a name
+# after "and" ("Park and \'Abel S\'agodi" -> "Abel S\'agodi"), so it gets the
+# list with each backslash replaced by this placeholder; escaped braces keep
+# their backslash so the splitter still skips them.
+_BACKSLASH = "\ue000"
+
+
 def persons(value):
     value = " ".join((value or "").split())
     if not value:
         return []
     try:
-        return [person(n) for n in split_multiple_persons_names(value)]
+        names = split_multiple_persons_names(re.sub(r"\\(?![{}])", _BACKSLASH, value))
+        return [person(n.replace(_BACKSLASH, "\\")) for n in names]
     except Exception as err:  # bibtexparser raises assorted types on malformed lists
         raise BibError(f"cannot parse names {value!r}: {err}") from err
 
