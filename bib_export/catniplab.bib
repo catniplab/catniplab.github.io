@@ -4,6 +4,25 @@
 %   raw file: https://catniplab.github.io/bib_export/catniplab.bib
 % Any other copy may be stale. Make corrections there, not in a copy.
 % New entries go at the top, below this comment.
+%
+% RULE for agents and editors - preprint identifiers (the eprint field).
+% (No at-sign in these comment lines: BibTeX would read it as an entry.)
+% - arXiv: entry type Unpublished, archivePrefix = {arXiv}, eprint = {<id>}
+%   (e.g. 2507.05505), primaryclass = the paper's primary category on arXiv
+%   (e.g. math.DS). No journal: the lab site shows arXiv:<id> from eprint and
+%   the CV prints arXiv:<id> [<primaryclass>].
+% - bioRxiv, DOI prefix 10.1101: archivePrefix = {bioRxiv}, eprint = the part
+%   after 10.1101/ (e.g. 2021.04.14.439872).
+% - bioRxiv, DOI prefix 10.64898 (minted from late 2025): no archivePrefix or
+%   eprint, because the link would be built under 10.1101. Use
+%   journal = {bioRxiv}, doi and url instead (e.g. Jeon2026a).
+% - Never repeat the eprint identifier in note, journal or howpublished
+%   (no note = {arXiv preprint arXiv:<id>}): the CV (hunsrtEprint.bst) and the
+%   lab site (build_publications.py) print eprint themselves and would show it
+%   twice. A style that ignores eprint then prints no identifier; accepted.
+% - When a preprint is published, change the entry type and add the venue, but
+%   keep the key and archivePrefix/eprint/primaryclass; the site links both.
+% Other entry conventions: README.md, "catniplab.bib conventions".
 
 @Unpublished{dePolavieja2026a,
     author = {Gonzalo G. de Polavieja and Doohyun Sung and Il Memming Park and {\'A}bel S{\'a}godi},
@@ -169,7 +188,6 @@
     keywords = {state-space models, sequence models, Bayesian filtering, associative memory},
     abstract = {We introduce the design-model framework: a way to derive efficient recurrent sequence maps from explicit assumptions about memory. A design model writes evidence into memory by exact Bayesian filtering; a query-dependent readout produces a predictive distribution whose mean is the layer output. In our linear-Gaussian instantiation, the Bayesian Layer propagates both a mean and a covariance: the covariance tracks uncertainty over stored associations, steering writes toward uncertain directions, attenuating gains as evidence accumulates, and preserving confident memories. The same framework unifies several sub-quadratic recurrences. Linear attention, GLA, and Mamba-2/SSD are exact filters under one design model, whereas DeltaNet and related Delta-rule models arise as covariance-reset reductions under another. Restoring the covariance yields closed-form predictions for retrieval dynamics, verified empirically, and improves robustness beyond the training regime across controlled collision studies, learned associative recall, and the Zoology MQAR benchmark; distilling Bayesian Layers into a pretrained 340M Gated DeltaNet improves RULER long-context retrieval at matched compute.},
   tags = {state-space-models;machine-learning},
-  note = {arXiv preprint arXiv:2605.31163},
 }
 
 @PhdThesis{Vermani2025b,
@@ -267,7 +285,6 @@
   themes = {language},
   tags = {continuous-attractors;dynamical-archetypes;working-memory;recurrent-neural-networks},
   selected = {true},
-  note = {arXiv preprint arXiv:2507.05505},
 }
 
 @InProceedings{Sagodi2025a,

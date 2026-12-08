@@ -54,18 +54,10 @@ you are not otherwise changing.
 
 #### Preprints
 
-- arXiv: `@Unpublished` with `archivePrefix = {arXiv}`, `eprint = {2507.05505}`
-  and `primaryclass` set to the paper's primary category on arXiv (e.g.
-  `math.DS`). No `journal`: the page shows `arXiv:<id>` from `eprint`, and the
-  CV prints `arXiv:<id> [<primaryclass>]`.
-- bioRxiv, DOI prefix `10.1101`: `archivePrefix = {bioRxiv}` and `eprint` set
-  to the part after `10.1101/` (e.g. `2021.04.14.439872`).
-- bioRxiv, DOI prefix `10.64898` (minted from late 2025): no
-  `archivePrefix`/`eprint`, because the link would be built under `10.1101`.
-  Use `journal = {bioRxiv}`, `doi` and `url` instead (e.g. `Jeon2026a`).
-- When a preprint is published, change the entry type and add the venue, but
-  keep the key and the `archivePrefix`/`eprint`/`primaryclass` fields; the page
-  links both versions.
+The rule for preprint identifiers (arXiv, bioRxiv `10.1101` and `10.64898`,
+`archivePrefix`/`eprint`/`primaryclass`, published preprints, and never
+repeating the identifier in `note`) is the RULE comment at the top of
+`bib_export/catniplab.bib`, so it travels with every copy of the file.
 
 #### Site-specific fields
 
