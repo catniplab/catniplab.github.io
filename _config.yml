@@ -85,5 +85,6 @@ exclude:
     - bib_export/pre-commit
     - bib_export/tests
     - bib_export/__pycache__
+    - tools
 
 timezone: America/New_York

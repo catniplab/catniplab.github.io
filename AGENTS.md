@@ -82,3 +82,50 @@ Date: the system clock (`date +%F`) only.
 - Softened wording ("AI-assisted") on a post that is mostly AI-written.
 - A note hidden or styled to be unreadable; it stays the visible last paragraph.
 - A fabricated or self-reported model version.
+
+## Profile photos on the People page
+
+`.profile-photo` (`_sass/_profile.scss`) draws every photo on `people.md`
+in a fixed 180x180 box clipped to a hexagon, with no `object-fit`.
+A photo that is not square is stretched,
+and hair near the top edge is cut off by the hexagon.
+So a profile photo must be:
+
+- square, at most 1000x1000 (shown at 180 px; 1000 covers high-DPI screens);
+- framed like `images/Abel_Sagodi_sq.jpg`: face centred horizontally,
+  face about a third of the width,
+  and a visible gap between the hair and the top of the hexagon;
+- free of EXIF/GPS metadata (the site is public).
+
+`tools/profile_photo.py` produces all three from the photo a person sends,
+and holds the measured framing numbers:
+
+```sh
+uv run tools/profile_photo.py images/First-Last.jpg images/First-Last.jpg
+```
+
+It finds the face (OpenCV) and the top of the head above it, then crops the square.
+When the photo has too little room above the head, as studio headshots often do,
+it extends the plain backdrop upward with no visible seam.
+It refuses when the backdrop is not plain or the hair touches the top edge;
+then ask the person for a photo with more room above the head.
+When the face is larger than the target, the crop takes the full width,
+so zoom and horizontal centring are limited to what the photo allows.
+Override what it detects with `--cx` (face centre x), `--side` (crop side; larger zooms out)
+and `--head-top` (first row of hair), all in source pixels.
+
+It prints what it measured and decided.
+Always look at the output and at the rendered page
+(`./docker.sh`, `localhost:4000/people/`) before committing.
+Several older photos predate this rule (not square, or hair cut by the hexagon);
+fix one with the tool when you touch its entry.
+
+### Reviewing a pull request that adds a member
+
+1. `gh pr checkout <n>`; check the photo with `sips -g pixelWidth -g pixelHeight <file>`
+   and the entry's place in `people.md`.
+2. If the photo breaks a rule above, run the tool on it, keeping the contributor's file name.
+3. When the PR allows maintainer edits, commit the fixed photo and push it to the PR branch:
+   `git push git@github.com:<owner>/catniplab.github.io.git HEAD:<branch>`,
+   with owner and branch from `gh pr view <n> --json headRepositoryOwner,headRefName`.
+   Pushing there and merging are both public: wait for Memming's OK.
