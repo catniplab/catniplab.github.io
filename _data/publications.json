@@ -1,5 +1,149 @@
 [
   {
+    "key": "Jeon2027a",
+    "kind": "abstract",
+    "kind_name": "Conference abstract",
+    "refereed": true,
+    "year": 2027,
+    "month": null,
+    "year_label": "2027",
+    "authors": [
+      {
+        "family": "Jeon",
+        "von": "",
+        "given": "Hyungju",
+        "jr": "",
+        "display": "Jeon, H.",
+        "member": true
+      },
+      {
+        "family": "Park",
+        "von": "",
+        "given": "Il Memming",
+        "jr": "",
+        "display": "Park, I. M.",
+        "member": true
+      }
+    ],
+    "authors_html": "<strong class=\"member\">Jeon, H.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
+    "title": "Plan before you stimulate: information-guided input design to identify neural dynamics online",
+    "title_html": "Plan before you stimulate: information-guided input design to identify neural dynamics online",
+    "venue_html": "Computational and Systems Neuroscience (COSYNE)",
+    "note_html": "",
+    "in_press": false,
+    "abstract_html": "",
+    "links": [],
+    "themes": [
+      "neurotech"
+    ],
+    "tags": [
+      "neural-control",
+      "real-time",
+      "active-learning",
+      "state-space-models"
+    ],
+    "labels": [
+      {
+        "group": "theme",
+        "id": "neurotech",
+        "name": "Neurotechnology for real-time experiments"
+      },
+      {
+        "group": "research",
+        "id": "neural-control",
+        "name": "Control of neural dynamics"
+      },
+      {
+        "group": "method",
+        "id": "real-time",
+        "name": "Real-time and closed-loop methods"
+      },
+      {
+        "group": "method",
+        "id": "active-learning",
+        "name": "Active learning and experimental design"
+      },
+      {
+        "group": "research",
+        "id": "state-space-models",
+        "name": "State-space models"
+      }
+    ],
+    "selected": false,
+    "apa_html": "Jeon, H., & Park, I. M. (2027). <i>Plan before you stimulate: information-guided input design to identify neural dynamics online</i> [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
+    "apa_text": "Jeon, H., & Park, I. M. (2027). Plan before you stimulate: information-guided input design to identify neural dynamics online [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
+    "bibtex": "@inproceedings{Jeon2027a,\n  author = {Hyungju Jeon and Il Memming Park},\n  title = {Plan before you stimulate: information-guided input design to identify neural dynamics online},\n  booktitle = {Computational and Systems Neuroscience ({COSYNE})},\n  year = 2027,\n}"
+  },
+  {
+    "key": "Sagodi2027a",
+    "kind": "abstract",
+    "kind_name": "Conference abstract",
+    "refereed": true,
+    "year": 2027,
+    "month": null,
+    "year_label": "2027",
+    "authors": [
+      {
+        "family": "Ságodi",
+        "von": "",
+        "given": "Ábel",
+        "jr": "",
+        "display": "Ságodi, Á.",
+        "member": true
+      },
+      {
+        "family": "Park",
+        "von": "",
+        "given": "Il Memming",
+        "jr": "",
+        "display": "Park, I. M.",
+        "member": true
+      }
+    ],
+    "authors_html": "<strong class=\"member\">Ságodi, Á.</strong>, &amp; <strong class=\"member\">Park, I. M.</strong>",
+    "title": "Input-driven dynamical archetypes identify attractor structure in head-direction and hypothalamic circuits",
+    "title_html": "Input-driven dynamical archetypes identify attractor structure in head-direction and hypothalamic circuits",
+    "venue_html": "Computational and Systems Neuroscience (COSYNE)",
+    "note_html": "",
+    "in_press": false,
+    "abstract_html": "",
+    "links": [],
+    "themes": [
+      "language"
+    ],
+    "tags": [
+      "dynamical-archetypes",
+      "continuous-attractors",
+      "head-direction"
+    ],
+    "labels": [
+      {
+        "group": "theme",
+        "id": "language",
+        "name": "Improving our language for neural computation"
+      },
+      {
+        "group": "research",
+        "id": "dynamical-archetypes",
+        "name": "Dynamical archetypes"
+      },
+      {
+        "group": "research",
+        "id": "continuous-attractors",
+        "name": "Continuous attractors"
+      },
+      {
+        "group": "area",
+        "id": "head-direction",
+        "name": "Head direction"
+      }
+    ],
+    "selected": false,
+    "apa_html": "Ságodi, Á., & Park, I. M. (2027). <i>Input-driven dynamical archetypes identify attractor structure in head-direction and hypothalamic circuits</i> [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
+    "apa_text": "Ságodi, Á., & Park, I. M. (2027). Input-driven dynamical archetypes identify attractor structure in head-direction and hypothalamic circuits [Conference abstract]. Computational and Systems Neuroscience (COSYNE).",
+    "bibtex": "@inproceedings{Sagodi2027a,\n  author = {{\\'A}bel S{\\'a}godi and Il Memming Park},\n  title = {Input-driven dynamical archetypes identify attractor structure in head-direction and hypothalamic circuits},\n  booktitle = {Computational and Systems Neuroscience ({COSYNE})},\n  year = 2027,\n}"
+  },
+  {
     "key": "Sagodi2026b",
     "kind": "conference",
     "kind_name": "Conference paper",
