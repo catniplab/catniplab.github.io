@@ -54,6 +54,11 @@ permalink: /people/
 ![Mengjiao Zuo](/images/Mengjiao-Zuo.jpg){: .profile-photo }
 * PhD student, Champalimaud Centre for the Unknown
 
+{: .person-name }
+## Ariel Xu
+![Ariel Xu](/images/ariel.png){: .profile-photo }
+* PhD student, Champalimaud Centre for the Unknown
+
 {% comment %}
 ## Future lab member
 ![Cartoon MRI head](/images/MRI_brain_outline_memming.png){: .profile-photo }
