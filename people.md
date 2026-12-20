@@ -56,7 +56,7 @@ permalink: /people/
 
 {: .person-name }
 ## Ariel Xu
-![Ariel Xu](/images/ariel.png){: .profile-photo }
+![Ariel Xu](/images/ariel.JPG){: .profile-photo }
 * PhD student, Champalimaud Centre for the Unknown
 
 {% comment %}
