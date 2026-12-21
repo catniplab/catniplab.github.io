@@ -59,6 +59,11 @@ permalink: /people/
 ![Ariel Xu](/images/Ariel-Xu.jpg){: .profile-photo }
 * PhD student, Champalimaud Centre for the Unknown
 
+{: .person-name }
+## Francesco Costantino
+![Francesco Costantino](/images/Francesco-Costantino.jpg){: .profile-photo }
+* PhD student, Champalimaud Centre for the Unknown
+
 {% comment %}
 ## Future lab member
 ![Cartoon MRI head](/images/MRI_brain_outline_memming.png){: .profile-photo }
