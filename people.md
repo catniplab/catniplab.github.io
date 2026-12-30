@@ -224,10 +224,12 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 </div>
 
 <div class="person" markdown="1">
-### Kathleen Esfahany
+### [Kathleen Esfahany](https://www.knesfahany.com/)
 ![Kathleen Esfahany](/images/kathleen.jpg){: .profile-photo loading="lazy" }
-* Harvard
-* MIT
+* PhD candidate in Neuroscience, Harvard University ([Farrell Lab](https://www.farrellneuro.com/kathleen-bio))
+* BS in Computation and Cognition, MIT (2023)
+* Undergraduate research on [dreaming and creativity](https://www.media.mit.edu/posts/dreams-and-creativity/)
+  in the MIT Media Lab's Fluid Interfaces group
 * Ward Melville High School
 * Simons Summer Research Program (2017 summer)
 * Intern Researcher (2017-2018)
@@ -237,6 +239,9 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 <div class="person" markdown="1">
 ### David Hocker
 ![David Hocker](/images/Hocker.jpg){: .profile-photo loading="lazy" }
+* Postdoctoral researcher at New York University in the
+  [Constantinople Lab](https://constantinoplelab.com/group/) and
+  [Savin Lab](https://www.savinlab.org/people)
 * Postdoctoral researcher (2016 Jun -- 2017 Dec), [Department of Neurobiology and Behavior (NBB)](https://medicine.stonybrookmedicine.edu/neurobiology), Stony Brook University
 
 </div>
