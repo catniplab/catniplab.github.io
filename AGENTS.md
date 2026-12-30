@@ -85,9 +85,11 @@ Date: the system clock (`date +%F`) only.
 
 ## Profile photos on the People page
 
-`.profile-photo` (`_sass/_profile.scss`) draws every photo on `people.md`
-in a fixed 180x180 box clipped to a hexagon, with no `object-fit`.
-A photo that is not square is stretched,
+Each member on `people.md` is one `<div class="person" markdown="1">` block;
+the block to copy is a comment in `people.md`, right after the current members.
+`.profile-photo` (`_sass/_profile.scss`) draws the photo beside the text
+in a fixed 180x180 box clipped to a hexagon, with `object-fit: cover`.
+A photo that is not square loses its edges to a centre crop,
 and hair near the top edge is cut off by the hexagon.
 So a profile photo must be:
 
@@ -122,8 +124,9 @@ fix one with the tool when you touch its entry.
 
 ### Reviewing a pull request that adds a member
 
-1. `gh pr checkout <n>`; check the photo with `sips -g pixelWidth -g pixelHeight <file>`
-   and the entry's place in `people.md`.
+1. `gh pr checkout <n>`; check the photo with `sips -g pixelWidth -g pixelHeight <file>`,
+   its size with `ls -l` (every photo on the page is under 170 KB),
+   and that the entry follows the template block in `people.md`.
 2. If the photo breaks a rule above, run the tool on it, keeping the contributor's file name.
 3. When the PR allows maintainer edits, commit the fixed photo and push it to the PR branch:
    `git push git@github.com:<owner>/catniplab.github.io.git HEAD:<branch>`,

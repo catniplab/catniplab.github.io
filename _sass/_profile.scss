@@ -1,12 +1,64 @@
+// People page (people.md). Each member is one <div class="person" markdown="1">
+// holding the name (h3), the photo and a bullet list. kramdown puts the
+// .profile-photo class on the <img> itself, so the rules below target the image
+// and the entry directly, not descendants of a .profile-photo box.
+
+$photo-size: 180px;
+$photo-gap: 2rem;
+
+.person {
+    position: relative;
+    min-height: $photo-size;
+    margin: 2.5em 0;
+    padding-left: calc(#{$photo-size} + #{$photo-gap});  // text column beside the photo
+
+    h3 {
+        font-size: 1.8rem;
+        color: $darkerGray;
+        margin: 0 0 0.3em;
+    }
+
+    ul {
+        margin: 0.3em 0;
+
+        li {
+            margin: 0.3em 0;
+        }
+    }
+
+    // The photo's paragraph sits in the left column, wherever it is in the entry
+    > p:has(> .profile-photo) {
+        position: absolute;
+        top: 0;
+        left: 0;
+        margin: 0;
+    }
+
+    // Narrow screens: photo above the text
+    @include mobile {
+        min-height: 0;
+        padding-left: 0;
+
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        > p:has(> .profile-photo) {
+            position: static;
+            margin: 0.5em 0 1em;
+        }
+    }
+}
 
 .profile-photo {
     display: block;
-    width: 180px;
-    height: 180px;
-    overflow: hidden;
-    position: relative;
-    margin: 0.5em 0 1em 0;
-    transition: transform 0.3s ease, filter 0.3s ease;
+    width: $photo-size;
+    height: $photo-size;
+    object-fit: cover;  // a photo that is not square is cropped to its centre, not stretched
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: transform 0.3s ease;
 
     // Hexagonal clip-path (flat-top, equilateral)
     // Calculated for regular hexagon: height/width = √3/2
@@ -19,83 +71,14 @@
         0.0% 50.0%
     );
 
-    // Subtle border effect using drop-shadow
-    filter: drop-shadow(0 0 0 2px rgba($primary, 0.15))
-            drop-shadow(0 6px 12px rgba(0, 0, 0, 0.1));
-
     &:hover {
         transform: scale(1.08) rotate(2deg);
-        filter: drop-shadow(0 0 0 2px rgba($secondary, 0.3))
-                drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
-    }
-
-    &::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: linear-gradient(
-            135deg,
-            rgba($primary, 0.1) 0%,
-            transparent 50%,
-            rgba($secondary, 0.1) 100%
-        );
-        opacity: 0;
-        transition: opacity 0.3s ease;
-        pointer-events: none;
-        z-index: 1;
-    }
-
-    &:hover::before {
-        opacity: 1;
+        box-shadow: none;
     }
 }
 
-.profile-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    margin: 0;
-    box-shadow: none;
-    border-radius: 0;
-
-    &:hover {
-        transform: none;
-    }
-}
-
-.person-name {
-    font-family: $display;
-    font-weight: 600;
-    color: $darkerGray;
-    margin-top: 2.5em;
-    margin-bottom: 0.3em;
-
-    h2 {
-        margin-top: 0;
-        font-size: 1.8rem;
-
-        &::after {
-            display: none; // Remove underline accent for person names
-        }
-    }
-}
-
-// Modern people page layout
+// Social follow buttons - remove paragraph wrapping margins
 .page {
-    .person-name ~ ul {
-        margin-top: 0.5em;
-        margin-bottom: 0.5em;
-
-        li {
-            margin: 0.3em 0;
-        }
-    }
-
-    // Social follow buttons - remove paragraph wrapping margins
     p:has(.twitter-follow-button),
     p:has(.bluesky-follow-button) {
         margin: 0.3em 0 0.8em 0;
