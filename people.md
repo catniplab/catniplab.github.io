@@ -107,7 +107,7 @@ permalink: /people/
 
 {: .person-name }
 ## Piotr Sokol
-![Piotr as a dog with goggles](/images/Piotr_as_a_dog.png){: .profile-photo }
+![Piotr as a dog with goggles](/images/Piotr_as_a_dog.jpg){: .profile-photo }
 * Short-term Postdoctoral Fellow (2023 Jun -- Sep; 2025 May -- Sep), Champalimaud Centre for the Unknown
 * PhD student (2017 Aug -- 2023 May), Department of Neurobiology and Behavior, Stony Brook University
 
