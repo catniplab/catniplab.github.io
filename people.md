@@ -12,7 +12,7 @@ permalink: /people/
 * **Group Leader** at the [Champalimaud Centre for the Unknown](https://fchampalimaud.org/), Lisbon, Portugal
 * Co-founder of **RyvivyR**, a neurotech startup
 * **Visiting Associate Professor** at Stony Brook University, NY, USA
-* [Google scholar](https://scholar.google.com/citations?user=CsmltusAAAAJ), [DBLP](https://dblp.org/pid/00/4652-2.html), [ORCID](https://orcid.org/0000-0002-4255-7750)
+* [Google Scholar](https://scholar.google.com/citations?user=CsmltusAAAAJ), [DBLP](https://dblp.org/pid/00/4652-2.html), [ORCID](https://orcid.org/0000-0002-4255-7750)
 * [LinkedIn](https://www.linkedin.com/in/memming), [@memming.bsky.social](https://bsky.app/profile/memming.bsky.social), [memming@twitter/X](https://twitter.com/memming)
 * [neurotree](https://neurotree.org/neurotree/tree.php?pid=48684)
 * 2015–2023 Associate professor with tenure at Stony Brook University
@@ -25,6 +25,7 @@ permalink: /people/
 ### Matthew Dowling
 ![Matthew Dowling](/images/20240923-Matt_Dowling_portrait_Hawaii_serious_person_picture.jpg){: .profile-photo loading="lazy" }
 * Postdoctoral researcher, Champalimaud Centre for the Unknown
+* [Google Scholar](https://scholar.google.com/citations?user=Xv9KkTQAAAAJ)
 * X: [@matt_p_dowling](https://twitter.com/matt_p_dowling)
 
 </div>
@@ -33,6 +34,7 @@ permalink: /people/
 ### Germán Abrevaya
 ![Germán Abrevaya](/images/german.jpg){: .profile-photo loading="lazy" }
 * Postdoctoral researcher, Champalimaud Centre for the Unknown
+* [Google Scholar](https://scholar.google.com/citations?user=qQ51jJsAAAAJ)
 * X: [@GAbrevaya](https://twitter.com/GAbrevaya)
 
 </div>
@@ -41,6 +43,7 @@ permalink: /people/
 ### Ábel Ságodi
 ![Ábel Ságodi](/images/Abel_Sagodi_sq.jpg){: .profile-photo loading="lazy" }
 * PhD student, Champalimaud Centre for the Unknown
+* [Google Scholar](https://scholar.google.com/citations?user=-nSEXC0AAAAJ)
 * Bluesky: [@neurabel.bsky.social](https://bsky.app/profile/neurabel.bsky.social)
 
 </div>
@@ -49,6 +52,7 @@ permalink: /people/
 ### Hyungju Jeon
 ![Hyungju Jeon](/images/hyungju-jeon.jpeg){: .profile-photo loading="lazy" }
 * PhD student, Champalimaud Centre for the Unknown
+* [Google Scholar](https://scholar.google.com/citations?user=VocU3jcAAAAJ)
 
 </div>
 
@@ -118,6 +122,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 * PhD student (2020 Jun -- 2025 Oct), Champalimaud Centre for the Unknown, and Department of Neurobiology and Behavior, Stony Brook University
 * Postdoctoral Fellow (2025 Oct -- 2025 Dec), Champalimaud Centre for the Unknown
 * Now Postdoctoral Fellow at Emory University (with Chethan Pandarinath)
+* [Google Scholar](https://scholar.google.com/citations?user=r_bQ0pkAAAAJ)
 * X: [@AyeshaVermani](https://twitter.com/AyeshaVermani)
 
 </div>
@@ -126,6 +131,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ### Yves Bernaerts
 ![Yves Bernaerts](/images/Yves-Bernaerts.jpg){: .profile-photo loading="lazy" }
 * Postdoctoral researcher (2023 Jun -- 2025 Dec), Champalimaud Centre for the Unknown
+* [Google Scholar](https://scholar.google.com/citations?user=_iAW1WIAAAAJ)
 * X: [@YvesBernaerts](https://twitter.com/YvesBernaerts)
 
 </div>
@@ -143,6 +149,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ![Piotr as a dog with goggles](/images/Piotr_as_a_dog.jpg){: .profile-photo loading="lazy" }
 * Short-term Postdoctoral Fellow (2023 Jun -- Sep; 2025 May -- Sep), Champalimaud Centre for the Unknown
 * PhD student (2017 Aug -- 2023 May), Department of Neurobiology and Behavior, Stony Brook University
+* [Google Scholar](https://scholar.google.com/citations?user=Xy3bHqQAAAAJ)
 * X: [@MannyDePresso](https://twitter.com/MannyDePresso)
 
 </div>
@@ -176,6 +183,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ![](/images/MRI_brain_outline_memming.png){: .profile-photo loading="lazy" }
 * Master's student (2021 Sep -- 2023 May), Department of Neurobiology and Behavior, Stony Brook University
 * Now PhD student at Boston University
+* [Website](https://arora-tushar.github.io/)
 
 </div>
 
@@ -184,6 +192,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ![Josue Nassar](/images/Josue.jpg){: .profile-photo loading="lazy" }
 * PhD student (2018 Jan -- 2022 Apr), Department of Electrical & Computer Engineering, Stony Brook University
 * Co-advised by Dr. Mónica F. Bugallo 
+* [Google Scholar](https://scholar.google.com/citations?user=E2YTH3gAAAAJ)
 * X: [@JosueNassar](https://twitter.com/JosueNassar)
 
 </div>
@@ -194,6 +203,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 * Research Scientist, Machine Learning Team, Functional Magnetic Resonance Imaging Facility, National Institute of Mental Health (NIMH) as of 2022
 * Postdoctoral Associate (2016 Aug -- 2021 Aug), [Department of Neurobiology and Behavior (NBB)](https://medicine.stonybrookmedicine.edu/neurobiology), Stony Brook University
 * PhD student (2015 Jun -- 2016 Aug), Applied Mathematics and Statistics, Stony Brook University
+* [Google Scholar](https://scholar.google.com/citations?user=c6bCVMUAAAAJ)
 * X: [@yuanz271](https://twitter.com/yuanz271)
 
 </div>
@@ -212,6 +222,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ![Diego Arribas](/images/diego.jpg){: .profile-photo loading="lazy" }
 * Visiting scholar (2020 Jan -- 2020 Dec)
 * PhD student, Biomedicine Research Institute of Buenos Aires
+* [Google Scholar](https://scholar.google.com/citations?user=UxIKx50AAAAJ)
 
 </div>
 
@@ -233,6 +244,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 * Ward Melville High School
 * Simons Summer Research Program (2017 summer)
 * Intern Researcher (2017-2018)
+* [Google Scholar](https://scholar.google.com/citations?user=ARln7BQAAAAJ)
 
 </div>
 
@@ -243,6 +255,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
   [Constantinople Lab](https://constantinoplelab.com/group/) and
   [Savin Lab](https://www.savinlab.org/people)
 * Postdoctoral researcher (2016 Jun -- 2017 Dec), [Department of Neurobiology and Behavior (NBB)](https://medicine.stonybrookmedicine.edu/neurobiology), Stony Brook University
+* [Google Scholar](https://scholar.google.com/citations?user=o0E9-dUAAAAJ)
 
 </div>
 
@@ -250,6 +263,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ### Eben Kadile
 ![Eben Kadile](/images/Eben.jpg){: .profile-photo loading="lazy" }
 * Undergraduate student, Department of Mathematics, Stony Brook University
+* [Google Scholar](https://scholar.google.com/citations?user=-9GKDGQAAAAJ)
 
 </div>
 
