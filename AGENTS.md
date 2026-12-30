@@ -94,10 +94,14 @@ and hair near the top edge is cut off by the hexagon.
 So a profile photo must be:
 
 - square, at most 1000x1000 (shown at 180 px; 1000 covers high-DPI screens);
-- framed like `images/Abel_Sagodi_sq.jpg`: face centred horizontally,
+- framed roughly like `images/Abel_Sagodi_sq.jpg`: face centred horizontally,
   face about a third of the width,
-  and a visible gap between the hair and the top of the hexagon;
+  and the head not visibly cut off by the top of the hexagon;
 - free of EXIF/GPS metadata (the site is public).
+
+The framing is a target, not a pass/fail test.
+Hair that touches the hexagon edge, or loses a few pixels to it, is fine;
+so is a face somewhat larger or smaller than a third.
 
 `tools/profile_photo.py` produces all three from the photo a person sends,
 and holds the measured framing numbers:
@@ -119,8 +123,10 @@ and `--head-top` (first row of hair), all in source pixels.
 It prints what it measured and decided.
 Always look at the output and at the rendered page
 (`./docker.sh`, `localhost:4000/people/`) before committing.
-Several older photos predate this rule (not square, or hair cut by the hexagon);
-fix one with the tool when you touch its entry.
+Several older photos predate this rule.
+Fix one with the tool when you touch its entry
+only if it is not square or the hexagon cuts visibly into the head;
+do not reframe a photo for a near miss.
 
 ### Reviewing a pull request that adds a member
 
