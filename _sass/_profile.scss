@@ -77,21 +77,6 @@ $photo-gap: 2rem;
     }
 }
 
-// Social follow buttons - remove paragraph wrapping margins
-.page {
-    p:has(.twitter-follow-button),
-    p:has(.bluesky-follow-button) {
-        margin: 0.3em 0 0.8em 0;
-    }
-
-    .twitter-follow-button,
-    .bluesky-follow-button {
-        display: inline-block;
-        margin: 0;
-        font-size: 0.85rem;
-    }
-}
-
 .center-image {
     margin: 0 auto;
     display: block;

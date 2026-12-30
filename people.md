@@ -4,8 +4,6 @@ title: People
 permalink: /people/
 ---
 
-<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');</script>
-
 ## Current members
 
 <div class="person" markdown="1">
@@ -14,9 +12,9 @@ permalink: /people/
 * **Group Leader** at the [Champalimaud Centre for the Unknown](https://fchampalimaud.org/), Lisbon, Portugal
 * Co-founder of **RyvivyR**, a neurotech startup
 * **Visiting Associate Professor** at Stony Brook University, NY, USA
-* [Google scholar](http://scholar.google.com/citations?user=CsmltusAAAAJ), [DBLP](http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/p/Park_0002:Il.html), [ORCID](http://orcid.org/0000-0002-4255-7750)
-* [LinkedIn](http://www.linkedin.com/in/memming), [@memming.bsky.social](https://bsky.app/profile/memming.bsky.social), [memming@twitter/X](http://twitter.com/memming)
-* [neurotree](http://neurotree.org/neurotree/tree.php?pid=48684)
+* [Google scholar](https://scholar.google.com/citations?user=CsmltusAAAAJ), [DBLP](https://dblp.org/pid/00/4652-2.html), [ORCID](https://orcid.org/0000-0002-4255-7750)
+* [LinkedIn](https://www.linkedin.com/in/memming), [@memming.bsky.social](https://bsky.app/profile/memming.bsky.social), [memming@twitter/X](https://twitter.com/memming)
+* [neurotree](https://neurotree.org/neurotree/tree.php?pid=48684)
 * 2015–2023 Associate professor with tenure at Stony Brook University
 * 2010–2014 postdoc with [Jonathan Pillow](https://pillowlab.princeton.edu) (UT Austin)
 * 2006–2010 PhD under [José C. Príncipe](https://www.cnel.ufl.edu) (University of Florida)
@@ -27,8 +25,7 @@ permalink: /people/
 ### Matthew Dowling
 ![Matthew Dowling](/images/20240923-Matt_Dowling_portrait_Hawaii_serious_person_picture.jpg){: .profile-photo loading="lazy" }
 * Postdoctoral researcher, Champalimaud Centre for the Unknown
-
-<a href="https://twitter.com/matt_p_dowling" class="twitter-follow-button" data-show-count="false">Follow @matt_p_dowling</a>
+* X: [@matt_p_dowling](https://twitter.com/matt_p_dowling)
 
 </div>
 
@@ -36,8 +33,7 @@ permalink: /people/
 ### Germán Abrevaya
 ![Germán Abrevaya](/images/german.jpg){: .profile-photo loading="lazy" }
 * Postdoctoral researcher, Champalimaud Centre for the Unknown
-
-<a href="https://twitter.com/GAbrevaya" class="twitter-follow-button" data-show-count="false">Follow @GAbrevaya</a>
+* X: [@GAbrevaya](https://twitter.com/GAbrevaya)
 
 </div>
 
@@ -45,8 +41,7 @@ permalink: /people/
 ### Ábel Ságodi
 ![Ábel Ságodi](/images/Abel_Sagodi_sq.jpg){: .profile-photo loading="lazy" }
 * PhD student, Champalimaud Centre for the Unknown
-
-<a href="https://bsky.app/profile/neurabel.bsky.social" class="bluesky-follow-button">Follow @neurabel.bsky.social</a>
+* Bluesky: [@neurabel.bsky.social](https://bsky.app/profile/neurabel.bsky.social)
 
 </div>
 
@@ -120,8 +115,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 * PhD student (2020 Jun -- 2025 Oct), Champalimaud Centre for the Unknown, and Department of Neurobiology and Behavior, Stony Brook University
 * Postdoctoral Fellow (2025 Oct -- 2025 Dec), Champalimaud Centre for the Unknown
 * Now Postdoctoral Fellow at Emory University (with Chethan Pandarinath)
-
-<a href="https://twitter.com/AyeshaVermani" class="twitter-follow-button" data-show-count="false">Follow @AyeshaVermani</a>
+* X: [@AyeshaVermani](https://twitter.com/AyeshaVermani)
 
 </div>
 
@@ -129,8 +123,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ### Yves Bernaerts
 ![Yves Bernaerts](/images/Yves-Bernaerts.jpg){: .profile-photo loading="lazy" }
 * Postdoctoral researcher (2023 Jun -- 2025 Dec), Champalimaud Centre for the Unknown
-
-<a href="https://twitter.com/YvesBernaerts" class="twitter-follow-button" data-show-count="false">Follow @YvesBernaerts</a>
+* X: [@YvesBernaerts](https://twitter.com/YvesBernaerts)
 
 </div>
 
@@ -147,8 +140,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ![Piotr as a dog with goggles](/images/Piotr_as_a_dog.jpg){: .profile-photo loading="lazy" }
 * Short-term Postdoctoral Fellow (2023 Jun -- Sep; 2025 May -- Sep), Champalimaud Centre for the Unknown
 * PhD student (2017 Aug -- 2023 May), Department of Neurobiology and Behavior, Stony Brook University
-
-<a href="https://twitter.com/MannyDePresso" class="twitter-follow-button" data-show-count="false">Follow @MannyDePresso</a>
+* X: [@MannyDePresso](https://twitter.com/MannyDePresso)
 
 </div>
 
@@ -172,8 +164,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 * Postdoc (2022 May -- 2023 May), Neurobiology and Behavior, Stony Brook University
 * PhD (2018 Jun -- 2022 Apr), Applied Mathematics and Statistics, Stony Brook University
 * Now CEO of RyvivyR
-
-<a href="https://twitter.com/IanDavidJordan" class="twitter-follow-button" data-show-count="false">Follow @IanDavidJordan</a>
+* X: [@IanDavidJordan](https://twitter.com/IanDavidJordan)
 
 </div>
 
@@ -190,8 +181,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 ![Josue Nassar](/images/Josue.jpg){: .profile-photo loading="lazy" }
 * PhD student (2018 Jan -- 2022 Apr), Department of Electrical & Computer Engineering, Stony Brook University
 * Co-advised by Dr. Mónica F. Bugallo 
-
-<a href="https://twitter.com/JosueNassar" class="twitter-follow-button" data-show-count="false">Follow @JosueNassar</a>
+* X: [@JosueNassar](https://twitter.com/JosueNassar)
 
 </div>
 
@@ -201,8 +191,7 @@ New member? Copy the block below, fill it in, and paste it above this comment.
 * Research Scientist, Machine Learning Team, Functional Magnetic Resonance Imaging Facility, National Institute of Mental Health (NIMH) as of 2022
 * Postdoctoral Associate (2016 Aug -- 2021 Aug), [Department of Neurobiology and Behavior (NBB)](https://medicine.stonybrookmedicine.edu/neurobiology), Stony Brook University
 * PhD student (2015 Jun -- 2016 Aug), Applied Mathematics and Statistics, Stony Brook University
-
-<a href="https://twitter.com/yuanz271" class="twitter-follow-button" data-show-count="false">Follow @yuanz271</a>
+* X: [@yuanz271](https://twitter.com/yuanz271)
 
 </div>
 
