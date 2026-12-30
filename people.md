@@ -56,6 +56,7 @@ permalink: /people/
 ### Mengjiao Zuo
 ![Mengjiao Zuo](/images/Mengjiao-Zuo.jpg){: .profile-photo loading="lazy" }
 * PhD student, Champalimaud Centre for the Unknown
+* Primary advisor: Dr. Alfonso Renart
 
 </div>
 
@@ -63,6 +64,7 @@ permalink: /people/
 ### Ariel Xu
 ![Ariel Xu](/images/Ariel-Xu.jpg){: .profile-photo loading="lazy" }
 * PhD student, Champalimaud Centre for the Unknown
+* Primary advisor: Dr. Joe Paton
 
 </div>
 
@@ -70,6 +72,7 @@ permalink: /people/
 ### Francesco Costantino
 ![Francesco Costantino](/images/Francesco-Costantino.jpg){: .profile-photo loading="lazy" }
 * PhD student, Champalimaud Centre for the Unknown
+* Co-advised by Dr. Juan Gallego
 
 </div>
 
